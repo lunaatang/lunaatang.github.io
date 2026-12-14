@@ -53,20 +53,6 @@ a{color:#7A4B16}a:hover{color:#4E2E0A}
 @keyframes rfout{to{opacity:0}}
 @media (prefers-reduced-motion: reduce){.riffle{display:none}}
 </style>
-<style>
-.dusk{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 92% 0%,rgba(255,236,190,.55) 0,rgba(255,236,190,0) 40%),radial-gradient(ellipse at 25% 15%,rgba(78,93,166,.5) 0,rgba(78,93,166,0) 55%),linear-gradient(160deg,rgba(62,76,144,.55) 0%,rgba(52,65,138,.6) 45%,rgba(44,56,118,.66) 80%,rgba(40,51,108,.7) 100%)}
-.dusk::after{content:"";position:absolute;inset:0;background:url(grain.png) repeat;background-size:220px;mix-blend-mode:overlay;opacity:.16}
-.dusk .glow{position:absolute;right:-160px;top:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,244,214,.85),rgba(255,222,160,.25) 50%,rgba(255,222,160,0) 100%);animation:glow 6s ease-in-out infinite alternate}
-@keyframes glow{from{transform:scale(.96);opacity:.85}to{transform:scale(1.04);opacity:1}}
-.dusk .win{position:absolute;left:0;top:0;width:1408px;height:768px}
-.dusk .tw{position:absolute;animation:twk 3s ease-in-out infinite}
-.dusk .tw.g{fill:#F2C66A}.dusk .tw.w{fill:#FFF3D6}.dusk .tw.p{fill:#F7D98E}
-@keyframes twk{0%,100%{transform:scale(.6) rotate(0);opacity:.45}50%{transform:scale(1.1) rotate(20deg);opacity:1}}
-.dusk .cm{position:absolute;fill:#F2C66A;opacity:.9;animation:bob 4s ease-in-out infinite alternate}
-@keyframes bob{from{translate:0 0}to{translate:0 -6px}}
-.pagelight{position:absolute;left:0;top:0;width:1408px;height:768px;z-index:60;pointer-events:none;mix-blend-mode:soft-light;opacity:.5}
-@media (prefers-reduced-motion: reduce){.dusk .glow,.dusk .tw,.dusk .cm{animation:none}}
-</style>
 </head>
 <body>
 <div id="fit">
