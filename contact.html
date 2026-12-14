@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联系方式 · 唐路娜</title>
+<meta name="description" content="唐路娜（Luna Tang）的个人网站：UIUC 数学学士，辅修哲学，关注大模型评测。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1235'/%3E%3Cpath d='M38 12a20 20 0 1 0 14 34A16 16 0 1 1 38 12z' fill='%23E2C27A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#05081A;overflow:hidden}
+#fit{position:absolute;left:0;top:0;width:1408px;height:768px;transform-origin:0 0}
+</style>
+<style>
+body{margin:0}
+.sky{position:relative;width:1408px;height:768px;overflow:hidden;background:#05081A;font-family:'Noto Serif SC',serif}
+.veil{position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(16,22,52,.15) 0%,rgba(5,8,24,.85) 75%,rgba(3,5,14,.96) 100%)}
+.cd{--rot:0deg;--rx:0deg;--ry:0deg;--lift:0px;--gx:50%;--gy:50%;position:absolute;width:560px;height:350px;border-radius:6px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.25),0 30px 60px rgba(0,0,0,.55),0 10px 20px rgba(0,0,0,.35);transform:perspective(1100px) rotate(var(--rot)) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.cd.tilting{transition:transform .15s ease-out}
+.cd:hover{--lift:-6px}
+.cd::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;border-radius:inherit;background:radial-gradient(circle at var(--gx) var(--gy),rgba(255,255,255,.34) 0,rgba(255,255,255,.1) 24%,rgba(255,255,255,0) 50%),linear-gradient(105deg,rgba(255,255,255,0) 42%,rgba(255,255,255,.16) 50%,rgba(255,255,255,0) 58%);background-size:100% 100%,300% 100%;background-position:0 0,var(--gx) 0;background-repeat:no-repeat;mix-blend-mode:screen;opacity:0;transition:opacity .45s ease}
+.cd:hover::after{opacity:1}
+.front{--rot:-3deg;left:196px;top:104px;z-index:1;background:#CDD3E8}
+.front .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+.back{--rot:2deg;left:668px;top:300px;z-index:2;background:#F4EEE1;text-align:left}
+.blob{position:absolute;border-radius:50%;filter:blur(38px)}
+.paper{position:absolute;inset:0;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");pointer-events:none}
+.back .nm{position:absolute;left:44px;top:40px;font-size:40px;font-weight:600;letter-spacing:.14em;color:#1C2140;line-height:1.1}
+.back .en{position:absolute;left:46px;top:96px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:24px;letter-spacing:.04em;color:#3A4478}
+.back .info{position:absolute;left:46px;top:212px;display:grid;grid-template-columns:auto auto;column-gap:16px;row-gap:10px;align-items:baseline;font-size:14px;color:#1C2140}
+.back .info .k{letter-spacing:.14em;color:#6B6A80;font-size:12.5px}
+.back .info .v{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:21px;letter-spacing:.03em;color:#1C2140;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.back .info .v:hover{color:#3A4478;text-decoration:underline;text-decoration-color:rgba(58,68,120,.4);text-underline-offset:4px}
+.back .info .v:focus-visible,.back:focus-visible,.under a:focus-visible{outline:1px solid #D7A944;outline-offset:4px}
+.under{position:absolute;left:0;right:0;top:694px;text-align:center;font-size:13px;letter-spacing:.24em;color:rgba(241,232,210,.5)}
+.under a{color:#D9BE7E;text-decoration:none;border-bottom:1px solid rgba(217,190,126,.45);padding-bottom:2px}
+.toast{position:absolute;left:50%;top:726px;transform:translate(-50%,6px);font-size:13px;letter-spacing:.2em;color:#D9BE7E;opacity:0;transition:opacity .35s ease,transform .35s ease}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.flow{position:absolute;inset:0;background:#1F1E2C;overflow:hidden}
+.fb{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(212,222,250,.88) 0,rgba(160,175,232,.7) 28%,rgba(118,136,204,.4) 55%,rgba(112,130,200,.12) 78%,rgba(112,130,200,0) 100%);animation:d1 22s ease-in-out infinite alternate;will-change:transform}
+.fb.d2{animation-name:d2}.fb.d3{animation-name:d3}.fb.d4{animation-name:d4}.fb.d5{animation-name:d5}.fb.d6{animation-name:d6}
+@keyframes d1{from{transform:translate(0,0) scale(1)}to{transform:translate(90px,40px) scale(1.12)}}
+@keyframes d2{from{transform:translate(0,0) scale(1.05)}to{transform:translate(-110px,50px) scale(.92)}}
+@keyframes d3{from{transform:translate(0,0)}to{transform:translate(-80px,90px) scale(1.15)}}
+@keyframes d4{from{transform:translate(0,0) scale(.95)}to{transform:translate(70px,-80px) scale(1.1)}}
+@keyframes d5{from{transform:translate(0,0)}to{transform:translate(-100px,-50px) scale(1.1)}}
+@keyframes d6{from{transform:translate(0,0) scale(1.08)}to{transform:translate(120px,-30px) scale(.94)}}
+.grain{position:absolute;inset:0;background:url(images/grain.png) repeat;background-size:220px 220px;mix-blend-mode:overlay;opacity:.55;pointer-events:none}
+.vw{position:relative;display:inline-block}
+.stamp{position:absolute;left:calc(100% + 12px);top:50%;width:40px;height:40px;margin-top:-22px;color:#B0452B;opacity:0;pointer-events:none}
+.stamp svg{display:block;filter:url(#inky)}
+.stamp.s1{animation:stamp1 1.9s ease-out both}.stamp.s2{animation:stamp2 1.9s ease-out both}
+@keyframes stamp1{0%{opacity:0;transform:scale(1.9) rotate(-30deg)}12%{opacity:.9;transform:scale(.9) rotate(-14deg)}20%{transform:scale(1) rotate(-16deg)}75%{opacity:.85;transform:scale(1) rotate(-16deg)}100%{opacity:0;transform:scale(1) rotate(-16deg)}}
+@keyframes stamp2{0%{opacity:0;transform:scale(1.9) rotate(-30deg)}12%{opacity:.9;transform:scale(.9) rotate(-14deg)}20%{transform:scale(1) rotate(-16deg)}75%{opacity:.85;transform:scale(1) rotate(-16deg)}100%{opacity:0;transform:scale(1) rotate(-16deg)}}
+@media (prefers-reduced-motion: reduce){.cd,.toast{transition:none}.fb{animation:none}.cd{--rx:0deg !important;--ry:0deg !important}.cd::after{display:none}.stamp.s1,.stamp.s2{animation:none;opacity:.85;transform:rotate(-16deg)}}
+</style>
+</head>
+<body>
+<div id="fit">
+<div class="sky"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="inky"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6"/><feComponentTransfer><feFuncA type="table" tableValues="0 .75 .95"/></feComponentTransfer></filter></svg>
+<div class="flow" aria-hidden="true"><span class="fb d1" style="left:-249px;top:-206px;width:780px;height:442px;animation-duration:22s"></span><span class="fb d2" style="left:561px;top:-138px;width:624px;height:338px;animation-duration:26s"></span><span class="fb d3" style="left:1197px;top:35px;width:338px;height:390px;animation-duration:19s"></span><span class="fb d4" style="left:-141px;top:240px;width:338px;height:364px;animation-duration:24s"></span><span class="fb d5" style="left:853px;top:390px;width:546px;height:325px;animation-duration:21s"></span><span class="fb d6" style="left:32px;top:584px;width:780px;height:338px;animation-duration:28s"></span><span class="fb d1" style="left:1044px;top:638px;width:390px;height:260px;animation-duration:17s"></span></div><div class="grain" aria-hidden="true"></div>
+
+<a class="back" href="index.html" style="position: absolute; left: 40px; top: 34px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(235,208,142,.55); border-radius: 2px; background: rgba(10,18,53,.7); color: #EBD08E; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; letter-spacing: .04em; z-index: 2">back</a>
+
+<div data-ev="mousemove:tilt mouseleave:untilt" class="cd front" role="img" aria-label="唐路娜的头像，背景点缀着黄色的小猫爪印">
+<img class="pic" src="images/avatar.jpg" alt="">
+</div>
+
+<div data-ev="mousemove:tilt mouseleave:untilt" class="cd back">
+<span class="blob" style="left: 330px; top: 30px; width: 230px; height: 210px; background: rgba(181,192,232,.85)"></span>
+<span class="blob" style="left: 300px; top: 150px; width: 190px; height: 170px; background: rgba(238,206,122,.7)"></span>
+<span class="paper"></span>
+<div class="nm">唐路娜</div>
+<div class="en">Luna Tang</div>
+<div class="info">
+<span class="k">邮箱</span><span class="vw"><button data-ev="click:copyA" class="v" aria-label="复制邮箱 lunat2@163.com">lunat2@163.com</button><span class="stamp" data-cls="stamp {{sA}}" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><g fill="currentColor"><ellipse cx="20" cy="26" rx="9.5" ry="7.5"/><ellipse cx="14.5" cy="28.5" rx="5.2" ry="4.6"/><ellipse cx="25.5" cy="28.5" rx="5.2" ry="4.6"/><ellipse cx="8.3" cy="17.5" rx="3.4" ry="4.4" transform="rotate(-22 8.3 17.5)"/><ellipse cx="15.4" cy="11.6" rx="3.4" ry="4.6" transform="rotate(-6 15.4 11.6)"/><ellipse cx="24.6" cy="11.6" rx="3.4" ry="4.6" transform="rotate(6 24.6 11.6)"/><ellipse cx="31.7" cy="17.5" rx="3.4" ry="4.4" transform="rotate(22 31.7 17.5)"/></g></svg></span></span>
+<span class="k">小红书号</span><span class="vw"><button data-ev="click:copyB" class="v" aria-label="复制小红书号 SoyLunaaa">SoyLunaaa</button><span class="stamp" data-cls="stamp {{sB}}" aria-hidden="true"><svg viewBox="0 0 40 40" width="40" height="40"><g fill="currentColor"><ellipse cx="20" cy="26" rx="9.5" ry="7.5"/><ellipse cx="14.5" cy="28.5" rx="5.2" ry="4.6"/><ellipse cx="25.5" cy="28.5" rx="5.2" ry="4.6"/><ellipse cx="8.3" cy="17.5" rx="3.4" ry="4.4" transform="rotate(-22 8.3 17.5)"/><ellipse cx="15.4" cy="11.6" rx="3.4" ry="4.6" transform="rotate(-6 15.4 11.6)"/><ellipse cx="24.6" cy="11.6" rx="3.4" ry="4.6" transform="rotate(6 24.6 11.6)"/><ellipse cx="31.7" cy="17.5" rx="3.4" ry="4.4" transform="rotate(22 31.7 17.5)"/></g></svg></span></span>
+</div>
+</div>
+
+<div class="toast" data-cls="toast {{toast}}"><span data-txt="msg"></span></div>
+</div>
+</div>
+<script>
+class DCLogic { constructor() { this.state = {}; } setState(o) { Object.assign(this.state, o); window.__render(); } }
+
+class Component extends DCLogic {
+renderVals() {
+const st = this.state || {};
+const copy = (key, text, msg) => () => {
+  try { if (navigator.clipboard) navigator.clipboard.writeText(text); } catch (e) {}
+  this.setState({ copied: msg, key: key, n: (st.n || 0) + 1 });
+  clearTimeout(this._t); this._t = setTimeout(() => this.setState({ copied: null, key: null }), 1900);
+};
+const calm = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sv = (k) => st.key === k ? ((st.n || 0) % 2 ? 's1' : 's2') : '';
+return {
+  toast: st.copied ? 'on' : '',
+  msg: st.copied || '',
+  sA: sv('A'),
+  sB: sv('B'),
+  copyA: copy('A', 'lunat2@163.com', '已复制邮箱'),
+  copyB: copy('B', 'SoyLunaaa', '已复制小红书号'),
+  tilt: (e) => {
+    if (calm) return;
+    const el = e.currentTarget; const r = el.getBoundingClientRect(); if (!r.width) return;
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    el.classList.add('tilting');
+    el.style.setProperty('--ry', ((x - .5) * 14).toFixed(2) + 'deg');
+    el.style.setProperty('--rx', ((.5 - y) * 10).toFixed(2) + 'deg');
+    el.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
+    el.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+  },
+  untilt: (e) => {
+    const el = e.currentTarget; el.classList.remove('tilting');
+    el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg');
+  }
+};
+}
+}
+
+
+(function () {
+  var root = document.getElementById('fit');
+  function fit() {
+    var s = Math.min(window.innerWidth / 1408, window.innerHeight / 768);
+    root.style.transform = 'translate(' + (window.innerWidth - 1408 * s) / 2 + 'px,' + (window.innerHeight - 768 * s) / 2 + 'px) scale(' + s + ')';
+  }
+  window.addEventListener('resize', fit); fit();
+  var comp = new Component();
+  function fill(t, v) { return t.replace(/\{\{\s*(\w+)\s*\}\}/g, function (m, k) { return v[k] == null ? '' : v[k]; }); }
+  window.__render = function () {
+    var v = comp.renderVals();
+    root.querySelectorAll('[data-cls]').forEach(function (el) { el.setAttribute('class', fill(el.getAttribute('data-cls'), v).trim()); });
+    root.querySelectorAll('[data-txt]').forEach(function (el) { var x = v[el.getAttribute('data-txt')]; el.textContent = x == null ? '' : x; });
+    root.querySelectorAll('[data-if]').forEach(function (el) { el.style.display = v[el.getAttribute('data-if')] ? 'contents' : 'none'; });
+    root.querySelectorAll('[data-ev]').forEach(function (el) {
+      el.getAttribute('data-ev').split(' ').forEach(function (pair) { var p = pair.split(':'); el['on' + p[0]] = v[p[1]] || null; });
+    });
+  };
+  window.__render();
+})();
+
+</script>
+</body>
+</html>
