@@ -54,7 +54,7 @@ a{color:#7A4B16}a:hover{color:#4E2E0A}
 @media (prefers-reduced-motion: reduce){.riffle{display:none}}
 </style>
 <style>
-.dusk{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 92% 0%,rgba(255,236,190,.55) 0,rgba(255,236,190,0) 40%),radial-gradient(ellipse at 25% 15%,#4E5DA6 0,rgba(78,93,166,0) 55%),linear-gradient(160deg,#3E4C90 0%,#34418A 45%,#2C3876 80%,#28336C 100%)}
+.dusk{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 92% 0%,rgba(255,236,190,.55) 0,rgba(255,236,190,0) 40%),radial-gradient(ellipse at 25% 15%,rgba(78,93,166,.5) 0,rgba(78,93,166,0) 55%),linear-gradient(160deg,rgba(62,76,144,.55) 0%,rgba(52,65,138,.6) 45%,rgba(44,56,118,.66) 80%,rgba(40,51,108,.7) 100%)}
 .dusk::after{content:"";position:absolute;inset:0;background:url(grain.png) repeat;background-size:220px;mix-blend-mode:overlay;opacity:.16}
 .dusk .glow{position:absolute;right:-160px;top:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,244,214,.85),rgba(255,222,160,.25) 50%,rgba(255,222,160,0) 100%);animation:glow 6s ease-in-out infinite alternate}
 @keyframes glow{from{transform:scale(.96);opacity:.85}to{transform:scale(1.04);opacity:1}}
@@ -71,7 +71,7 @@ a{color:#7A4B16}a:hover{color:#4E2E0A}
 <body>
 <div id="fit">
 <div style="position: relative; width: 1408px; height: 768px; overflow: hidden; background: #0A1235; font-family: 'Noto Serif SC', serif">
-<div class="dusk" aria-hidden="true">
+<img src="page-bg.jpg" alt="" style="position: absolute; inset: -30px; width: 1468px; height: 828px; object-fit: cover; filter: blur(12px) brightness(0.72) saturate(0.85) hue-rotate(-10deg)"><div class="dusk" aria-hidden="true">
 <div class="glow"></div>
 <svg class="win" viewBox="0 0 1408 768"><defs>
 <filter id="wb" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
