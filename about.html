@@ -7,6 +7,10 @@
 <meta name="description" content="唐路娜（Luna Tang）的个人网站：从数学和哲学出发理解 AI。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1235'/%3E%3Cpath d='M38 12a20 20 0 1 0 14 34A16 16 0 1 1 38 12z' fill='%23E2C27A'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="fonts.css">
+<link rel="preload" href="gold-wear.webp" as="image">
+<link rel="preload" href="cover-old.webp" as="image">
+<link rel="preload" href="cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="noto-serif-sc.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 html,body{margin:0;height:100%;background:#05081A;overflow:hidden}
 #fit{position:absolute;left:0;top:0;width:1408px;height:768px;transform-origin:0 0}
@@ -31,6 +35,7 @@ a{color:#7A4B16}a:hover{color:#4E2E0A}
 </style>
 <style>
 .riffle{position:absolute;left:264px;top:30px;width:880px;height:708px;z-index:40;pointer-events:none;animation:rfout .3s ease-out 3.3s forwards}
+.riffle.rfwait,.riffle.rfwait *{animation-play-state:paused!important}
 .riffle canvas{position:absolute;left:-900px;top:-40px;width:1800px;height:788px}
 .edge{position:absolute;left:10px;right:-10px;top:0;bottom:-8px;border-radius:2px 6px 6px 2px;background:repeating-linear-gradient(180deg,#E6D7B6 0 2px,#C8B48C 2px 3px);box-shadow:0 30px 60px rgba(0,0,0,.55);animation:edgeout .4s ease-out 1.0s forwards}
 .book{position:absolute;inset:-6px -10px -8px -4px;perspective:3200px;perspective-origin:0 50%;animation:bookin .5s cubic-bezier(.2,.7,.2,1) both}
@@ -113,7 +118,7 @@ a{color:#7A4B16}a:hover{color:#4E2E0A}
 <div data-if="catsOn" style="display:none">
 <svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 468px; top: 567px; transform-origin: center; animation-delay: 0.00s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 530px; top: 553px; transform-origin: center; animation-delay: 0.12s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 592px; top: 567px; transform-origin: center; animation-delay: 0.24s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 654px; top: 553px; transform-origin: center; animation-delay: 0.36s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 716px; top: 567px; transform-origin: center; animation-delay: 0.48s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 778px; top: 553px; transform-origin: center; animation-delay: 0.60s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 840px; top: 567px; transform-origin: center; animation-delay: 0.72s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 902px; top: 553px; transform-origin: center; animation-delay: 0.84s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 964px; top: 567px; transform-origin: center; animation-delay: 0.96s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 1026px; top: 553px; transform-origin: center; animation-delay: 1.08s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg><svg class="paw" viewBox="0 0 20 20" aria-hidden="true" style="left: 1088px; top: 567px; transform-origin: center; animation-delay: 1.20s"><g transform="rotate(90 10 10)" fill="#7A4B16"><ellipse cx="10" cy="13" rx="5" ry="4.2"></ellipse><ellipse cx="4.2" cy="7.6" rx="1.9" ry="2.4"></ellipse><ellipse cx="8" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="12" cy="4.6" rx="1.9" ry="2.5"></ellipse><ellipse cx="15.8" cy="7.6" rx="1.9" ry="2.4"></ellipse></g></svg>
 </div>
-<div class="riffle" aria-hidden="true"><div class="edge"></div><canvas></canvas><div class="book"><div class="cover"><div class="cf"><div class="gold">
+<div class="riffle rfwait" aria-hidden="true"><div class="edge"></div><canvas></canvas><div class="book"><div class="cover"><div class="cf"><div class="gold">
 <div class="rule"></div>
 <div class="ct1">VOL. L</div>
 <div class="ct2">Lexicon</div>
@@ -221,7 +226,11 @@ function frame(ts){
   if(t<3.7) requestAnimationFrame(frame); else if(R.parentNode) R.parentNode.removeChild(R);
 }
 window.__riffleAt=function(t){t0=0;frame(t*1000);};
-if(!window.__riffleManual) requestAnimationFrame(frame);
+function go(){ if(go.d) return; go.d=1; window.__rfGo=performance.now(); R.classList.remove('rfwait'); if(!window.__riffleManual) requestAnimationFrame(frame); }
+var need=['gold-wear.webp','cover-old.webp','endpaper-old.webp'].map(function(u){return new Promise(function(ok){var im=new Image(); im.onload=im.onerror=function(){ok();}; im.src=u;});});
+if(document.fonts&&document.fonts.load){ need.push(document.fonts.load('600 64px "Cormorant Garamond"').catch(function(){})); need.push(document.fonts.load('16px "Noto Serif SC"','汉').catch(function(){})); }
+Promise.all(need).then(function(){ requestAnimationFrame(function(){ requestAnimationFrame(go); }); });
+setTimeout(go,4000);
 })();
 </script>
 </body>
