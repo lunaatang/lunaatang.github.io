@@ -54,6 +54,16 @@ body{margin:0}
 @keyframes stamp2{0%{opacity:0;transform:scale(1.9) rotate(-30deg)}12%{opacity:.9;transform:scale(.9) rotate(-14deg)}20%{transform:scale(1) rotate(-16deg)}75%{opacity:.85;transform:scale(1) rotate(-16deg)}100%{opacity:0;transform:scale(1) rotate(-16deg)}}
 @media (prefers-reduced-motion: reduce){.cd,.toast{transition:none}.fb{animation:none}.cd{--rx:0deg !important;--ry:0deg !important}.cd::after{display:none}.stamp.s1,.stamp.s2{animation:none;opacity:.85;transform:rotate(-16deg)}}
 </style>
+<style>
+.front .wink{position:absolute;left:283.06px;top:179.86px;width:85.07px;height:53.47px;opacity:0;pointer-events:none;z-index:2}
+.front .wspark{position:absolute;left:366px;top:160px;width:20px;height:20px;fill:#F2C66A;opacity:0;pointer-events:none;z-index:3;filter:drop-shadow(0 0 4px rgba(255,230,160,.9))}
+.front .eyes{position:absolute;left:186px;top:170px;width:184px;height:70px;z-index:4;border-radius:40px}
+.front.winking .wink{animation:wink .75s ease both}
+.front.winking .wspark{animation:wsp .75s cubic-bezier(.2,.8,.3,1.2) both}
+@keyframes wink{0%{opacity:0}6%{opacity:1}74%{opacity:1}82%,100%{opacity:0}}
+@keyframes wsp{0%{opacity:0;transform:scale(.2) rotate(-30deg)}30%{opacity:1;transform:scale(1.15) rotate(10deg)}70%{opacity:1;transform:scale(1) rotate(0)}100%{opacity:0;transform:scale(.6) rotate(20deg)}}
+@media (prefers-reduced-motion: reduce){.front.winking .wspark{animation:none}}
+</style>
 </head>
 <body>
 <div id="fit">
@@ -63,7 +73,7 @@ body{margin:0}
 <a class="back" href="index.html" style="position: absolute; left: 40px; top: 34px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(235,208,142,.55); border-radius: 2px; background: rgba(10,18,53,.7); color: #EBD08E; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; letter-spacing: .04em; z-index: 2">back</a>
 
 <div data-ev="mousemove:tilt mouseleave:untilt" class="cd front" role="img" aria-label="唐路娜的头像，背景点缀着黄色的小猫爪印">
-<img class="pic" src="avatar.jpg" alt="">
+<img class="pic" src="avatar.jpg" alt=""><img class="wink" src="wink.png" alt=""><svg class="wspark" viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0 -10 C1 -2.5 2.5 -1 10 0 C2.5 1 1 2.5 0 10 C-1 2.5 -2.5 1 -10 0 C-2.5 -1 -1 -2.5 0 -10Z"/></svg><span class="eyes" aria-hidden="true"></span>
 </div>
 
 <div data-ev="mousemove:tilt mouseleave:untilt" class="cd back">
@@ -141,6 +151,12 @@ return {
   window.__render();
 })();
 
+</script>
+<script>
+(function(){var c=document.querySelector('.cd.front'), e=c&&c.querySelector('.eyes'); if(!e) return; var busy=false;
+ e.addEventListener('mouseenter',function(){ if(busy) return; busy=true; c.classList.remove('winking'); void c.offsetWidth; c.classList.add('winking');
+   setTimeout(function(){c.classList.remove('winking'); busy=false;},800); });
+})();
 </script>
 </body>
 </html>
