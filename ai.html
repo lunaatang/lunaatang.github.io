@@ -112,7 +112,21 @@ body{margin:0}
 .bgE canvas{position:absolute;left:0;top:0;width:1408px;height:768px}
 @media (prefers-reduced-motion: reduce){.bgE canvas{filter:none}}</style><style>h1.t{display:flex;align-items:flex-end;gap:3px;font-size:32px;line-height:1;letter-spacing:.08em}
 h1.t .wy{font-family:'Noto Serif SC',serif;font-style:normal;font-weight:700;font-size:32px;margin:0;color:#18204A}
-h1.t .aic{display:block;height:36px;width:auto;margin-bottom:-2px;filter:drop-shadow(0 0 6px rgba(255,200,90,.45))}</style></head>
+h1.t .aic{display:block;height:36px;width:auto;margin-bottom:-2px;filter:drop-shadow(0 0 6px rgba(255,200,90,.45))}</style><style id="m-hint-css">
+#fit{position:fixed!important}
+.m-hint{display:none}
+@media (orientation:portrait) and (max-width:820px){
+  .m-hint{display:flex;position:fixed;left:0;right:0;top:calc(50% + 27.3vw + 34px);flex-direction:column;align-items:center;gap:10px;z-index:9999;pointer-events:none;color:#E2C27A;text-align:center;animation:mhin .8s ease .6s both}
+  .m-hint svg{width:34px;height:34px;overflow:visible}
+  .m-hint .ph{transform-origin:17px 17px;animation:mrot 2.8s ease-in-out infinite}
+  .m-hint .zh{font-family:'Noto Serif SC',serif;font-size:14px;letter-spacing:.16em;padding-left:.16em}
+  .m-hint .en{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;letter-spacing:.04em;color:rgba(226,194,122,.62);margin-top:-6px}
+}
+@keyframes mrot{0%,25%{transform:rotate(0)}55%,85%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+@keyframes mhin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.m-hint .ph,.m-hint{animation:none}}
+</style>
+</head>
 <body>
 <div id="fit">
 <div style="position: relative; width: 1408px; height: 768px; overflow: hidden; background: #0A1235">
@@ -233,5 +247,6 @@ return v;
   for(var k=0;k<220;k++) step();
   if(!calm){ (function loop(){ step(); requestAnimationFrame(loop); })(); }
 })();
-</script></body>
+</script><div class="m-hint" aria-hidden="true"><svg viewBox="0 0 34 34"><g class="ph" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="10" y="3" width="14" height="28" rx="3"/><path d="M15 27.5h4" stroke-linecap="round"/></g></svg><div class="zh">横过手机，或用电脑打开</div><div class="en">best viewed in landscape</div></div>
+</body>
 </html>
