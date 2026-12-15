@@ -77,6 +77,9 @@ a{color:#EBD08E}a:hover{color:#F7E7BE}
 .vig{animation:vigl 1.8s ease 1.8s forwards}
 @keyframes vigl{to{opacity:.5}}
 @media (prefers-reduced-motion: reduce){.morig{animation:none !important;opacity:1}.vig{animation:none;opacity:.5}}</style>
+<style id="perf-opt">
+.tw{mix-blend-mode:normal!important;will-change:transform,opacity}
+</style>
 </head>
 <body>
 <div id="fit">
@@ -139,6 +142,13 @@ return v;
 <script>
 (function(){var sv=document.querySelector('svg.bloom'); if(!sv) return;
  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){ try{sv.setCurrentTime(10);}catch(e){} }})();
+</script>
+<script>
+(function(){ // after the bloom has finished, drop the mask so the background is a plain image
+  setTimeout(function(){ var sv=document.querySelector('svg.bloom'); if(!sv) return;
+    var ims=sv.querySelectorAll('image'); ims.forEach(function(im){ if(im.getAttribute('mask')) im.removeAttribute('mask'); else if(/home-bg-v2/.test(im.getAttribute('href')||'')) im.style.display='none'; });
+  }, 4200);
+})();
 </script>
 </body>
 </html>

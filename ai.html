@@ -109,7 +109,7 @@ body{margin:0}
 <style>
 .bgD{position:absolute;left:0;top:0;width:1408px;height:768px;background:#070A1E}
 </style><style>.bgE{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 30% 20%,#4A5AA0 0,rgba(74,90,160,0) 60%),radial-gradient(ellipse at 80% 85%,#46529A 0,rgba(70,82,154,0) 55%),linear-gradient(160deg,#36448A 0%,#2D3A7A 55%,#343C80 100%)}
-.bgE canvas{position:absolute;left:0;top:0;width:1408px;height:768px;filter:drop-shadow(0 0 2px rgba(255,214,120,.95)) drop-shadow(0 0 7px rgba(255,196,90,.55))}
+.bgE canvas{position:absolute;left:0;top:0;width:1408px;height:768px}
 @media (prefers-reduced-motion: reduce){.bgE canvas{filter:none}}</style><style>h1.t{display:flex;align-items:flex-end;gap:3px;font-size:32px;line-height:1;letter-spacing:.08em}
 h1.t .wy{font-family:'Noto Serif SC',serif;font-style:normal;font-weight:700;font-size:32px;margin:0;color:#18204A}
 h1.t .aic{display:block;height:36px;width:auto;margin-bottom:-2px;filter:drop-shadow(0 0 6px rgba(255,200,90,.45))}</style></head>
@@ -219,14 +219,16 @@ return v;
   function ang(x,y){ return Math.sin(x*0.0042+t*0.25)*1.6 + Math.cos(y*0.0051-t*0.18)*1.4 + Math.sin((x+y)*0.0018)*1.1; }
   function step(){
     g.globalCompositeOperation='destination-out'; g.fillStyle='rgba(0,0,0,0.06)'; g.fillRect(0,0,W,H);
-    g.globalCompositeOperation='lighter'; g.lineWidth=1.1; g.strokeStyle='rgba(255,212,118,0.5)';
+    g.globalCompositeOperation='lighter';
     g.beginPath();
     for(var i=0;i<N;i++){
       var p=P[i], a=ang(p.x,p.y), nx=p.x+Math.cos(a)*1.7, ny=p.y+Math.sin(a)*1.7;
       g.moveTo(p.x,p.y); g.lineTo(nx,ny); p.x=nx; p.y=ny; p.a++;
       if(p.x<0||p.x>W||p.y<0||p.y>H||p.a>360){p.x=Math.random()*W;p.y=Math.random()*H;p.a=0;}
     }
-    g.stroke(); t+=0.004;
+    g.lineWidth=5; g.strokeStyle='rgba(255,190,85,0.07)'; g.stroke();
+    g.lineWidth=2.4; g.strokeStyle='rgba(255,208,110,0.16)'; g.stroke();
+    g.lineWidth=1.1; g.strokeStyle='rgba(255,226,150,0.55)'; g.stroke(); t+=0.004;
   }
   for(var k=0;k<220;k++) step();
   if(!calm){ (function loop(){ step(); requestAnimationFrame(loop); })(); }
